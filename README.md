@@ -1,6 +1,6 @@
-# ADA-2026-A
+# ADA-20YY-ab
 Asignatura
-Ciclo escolar: 2025-B
+Ciclo escolar: 20YY-ab
 
 Sede: CIC
 
